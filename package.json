@@ -71,7 +71,7 @@
     "globals": "17.15.0",
     "happy-dom": "21.0.4",
     "https-proxy-agent": "9.1.0",
-    "msw": "3.0.11",
+    "msw": "3.0.12",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
