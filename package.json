@@ -70,7 +70,7 @@
     "eslint-plugin-simple-import-sort": "14.0.0",
     "globals": "17.15.1",
     "happy-dom": "21.0.4",
-    "https-proxy-agent": "9.1.0",
+    "https-proxy-agent": "9.1.1",
     "msw": "3.0.13",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
